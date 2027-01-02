@@ -1,4 +1,3 @@
-# telecom-churn-prediction
 # 📞 Telecom Customer Churn Prediction
 
 📡 **Domain:** Telecommunications

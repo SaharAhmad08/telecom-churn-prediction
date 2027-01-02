@@ -1,5 +1,5 @@
 # telecom-churn-prediction
-# 📞 ML-04: Telecom Customer Churn Prediction
+# 📞 Telecom Customer Churn Prediction
 
 📡 **Domain:** Telecommunications
 
